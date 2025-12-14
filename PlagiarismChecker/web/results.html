@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results | Plagiarism Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">Plagiarism Checker</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="check.html">Check Plagiarism</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="algorithm.html">Algorithm</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+    <div class="results-box">
+        <h2>Plagiarism History</h2>
+        <p>All previously checked plagiarism results are shown below.</p>
+
+        <table id="resultsTable">
+            <thead>
+                <tr>
+                    <th>Matched Text</th>
+                    <th>Dataset Name</th>
+                    <th>Source Link</th>
+                    <th>Plagiarism %</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+        <div style="margin-top:20px; text-align:right;">
+            <button onclick="clearHistory()">Clear History</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

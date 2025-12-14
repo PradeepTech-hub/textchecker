@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check | Plagiarism Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Plagiarism Checker</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="check.html">Check Plagiarism</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="algorithm.html">Algorithm</a></li>
+        <li><a href="about.html">About</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <!-- INPUT -->
+    <div class="input-box">
+        <h2>Enter Text or Upload File</h2>
+
+        <textarea id="inputText"
+            placeholder="Type or paste your content here..."></textarea>
+
+        <div class="buttons">
+            <input type="file" id="fileUpload" accept=".txt">
+            <button onclick="checkPlagiarism()">Check Plagiarism</button>
+        </div>
+    </div>
+
+    <!-- RESULTS (SAME PAGE) -->
+    <div class="results-box">
+        <h2>Plagiarism Result</h2>
+
+        <table id="resultsTable">
+            <thead>
+                <tr>
+                    <th>Matched Text</th>
+                    <th>Dataset Name</th>
+                    <th>Source Link</th>
+                    <th>Plagiarism %</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td colspan="4">No check performed yet</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
